@@ -165,7 +165,6 @@ applied-computer-vision-ml/
 ├── requirements.txt
 └── README.md
 ```
-
 ## Skills Demonstrated
 
 - Video-frame extraction and preprocessing
@@ -177,16 +176,6 @@ applied-computer-vision-ml/
 - Multiclass classification with MLP and SVM
 - ROC-curve and confusion-matrix evaluation
 - Reusable Python functions and workflow automation
-
-## Contributors
-
-Developed collaboratively by Team 512:
-
-- Mauricio Javier Carapia Barcena
-- Jared Noe Landeros Castellanos
-- Edgar Rodrigo Martínez Arroyo
-- María Cecilia Peña Bravo
-- Gustavo Romero Olaéz
 
 ## Academic Use
 
